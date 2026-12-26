@@ -79,7 +79,7 @@ The 60-minute full-recharge time, proportional recharge calculation, and 20% res
 TiranaFly/
 ├── Course Project.pdf
 ├── README.md
-├── Optimizing drone delivery.docx
+├── TiranaFly Report.docx
 ├── optimizing_drone_delivery.ipynb
 ├── Overview map.png
 ├── Delivery Visualization.png

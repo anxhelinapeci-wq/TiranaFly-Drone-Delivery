@@ -77,10 +77,13 @@ The 60-minute full-recharge time, proportional recharge calculation, and 20% res
 
 ```text
 TiranaFly/
+├── Course Project.pdf
 ├── README.md
+├── Optimizing drone delivery.docx
 ├── optimizing_drone_delivery.ipynb
-├── Map of Tirana.png
-└── Optimizing drone delivery.docx
+├── Overview map.png
+├── Delivery Visualization.png
+└── 
 ```
 
 The notebook contains the implementation, calculations, and visualizations. The report summarizes the problem formulation, methodology, assumptions, results, limitations, and recommendations.
